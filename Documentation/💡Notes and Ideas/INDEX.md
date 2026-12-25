@@ -1,5 +1,7 @@
 # Notes & Ideas: ITU-R BS.1770 Loudness Monitor
 
 <!-- wiki:index -->
-_Nothing filed here yet._
+| Page | What |
+|---|---|
+| [DEVELOPMENT-IDEAS.md](DEVELOPMENT-IDEAS.md) | Development ideas: TEST.AUDIO.LoudnessB1770 |
 <!-- /wiki:index -->
